@@ -1,16 +1,25 @@
 # Troubleshooting
 
-## Notifications not showing?
+## Common Issues
 
-- Make sure desktop notifications are enabled in your OS.
-- Use `--debug` to view internal logs.
+### Modified G-code does not work as expected
 
-## Sound issues?
+- Double-check that you typed the correct filename.
+- Verify the cooldown delay format (`sXX` or `mXX`).
+- Make sure your printer model matches or is compatible with PushTerm (designed for Bambu Lab X1 Carbon).
 
-- Ensure your system is not muted.
-- Set `style = toast` or `banner` to enable sound.
+### Printer nozzle damaged during push-off
 
-## Still stuck?
+- Always ensure you set a cooldown delay to let the printer cool before push-off.
+- PushTerm uses toolhead movement, not nozzle contact, but improper G-code or hardware differences may cause issues.
+- Test on non-critical prints first.
 
-Open an issue at  
-https://github.com/Andrews3dfactory/PushTerm/issues
+### Python errors on launch
+
+- Confirm you have Python 3.x installed.
+- Run `python --version` to check your Python version.
+- Ensure you run `launcher.py` from the correct directory.
+
+---
+
+Still having trouble? Open an issue on GitHub or contact Andrew’s 3D Factory support.
