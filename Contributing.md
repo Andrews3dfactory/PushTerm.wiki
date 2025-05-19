@@ -1,19 +1,26 @@
 # Contributing
 
-Thanks for your interest in improving PushTerm!
+Thank you for your interest in contributing to PushTerm!
 
-## Steps to Contribute
+## How to Contribute
 
-1. Fork the repository
-2. Create a new branch:  
-   `git checkout -b feature-name`
-3. Make your changes
-4. Commit:  
-   `git commit -m "Add feature"`
-5. Push:  
-   `git push origin feature-name`
-6. Open a Pull Request
+1. Fork the repository on GitHub.
+2. Clone your fork locally.
+3. Create a new branch for your feature or bugfix.
+4. Make your changes.
+5. Test thoroughly.
+6. Submit a pull request describing your changes.
 
-Please follow our coding style and be respectful in your interactions.
+## Code Style
 
-If you find bugs, open an issue or create a PR!
+- Follow Python best practices.
+- Include comments where necessary.
+- Keep code readable and maintainable.
+
+## Reporting Issues
+
+Please open issues for bugs, feature requests, or documentation improvements.
+
+---
+
+Your contributions help improve PushTerm for everyone!
