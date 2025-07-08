@@ -2,6 +2,10 @@
 
 **PushTerm** is a powerful, lightweight command-line tool designed to streamline and automate terminal workflows with modern push-notification-style feedback.
 
+⚠️ Legal Notice
+PushTerm v1 (this version) is released free and open-source under the MIT License and is not covered by any patents. You are free to use, modify, and distribute this version.
+Future versions of PushTerm may include proprietary logic and features that are patent-pending and protected. Only this original version (v1) is free for commercial and non-commercial use.
+
 ## 📚 Pages
 
 - [[Getting Started]]
