@@ -1,41 +1,73 @@
-# Welcome to the PushTerm wiki!
+# Welcome to the PushTerm Wiki!
 
-**PushTerm** is a powerful, lightweight command-line tool designed to streamline and automate terminal workflows with modern push-notification-style feedback.
+**PushTerm** is a powerful, lightweight command-line tool designed to streamline and automate terminal workflows with modern push-notification-style feedback.  
 
-⚠️ Legal Notice
-PushTerm v1 (this version) is released free and open-source under the MIT License and is not covered by any patents. You are free to use, modify, and distribute this version.
-Future versions of PushTerm may include proprietary logic and features that are patent-pending and protected. Only this original version (v1) is free for commercial and non-commercial use.
+---
 
-## 📚 Pages
+## 📋 Table of Contents
 
-- [[Getting Started]]
-- [[Configuration]]
-- [[Commands Reference]]
-- [[Troubleshooting]]
-- [[Contributing]]
+1. [Legal Notice](#-legal-notice)  
+2. [Wiki Pages](#-wiki-pages)  
+3. [Platform Note](#-platform-note)  
+4. [Support This Project](#-support-this-project)  
+5. [Update Coming Soon](#-update-coming-soon)  
 
-## 📝 Something to Note Down
+---
 
-Currently, **PushTerm** officially supports only Windows environments. If you manage to get it working on a Mac or other platforms, that's awesome — please feel free to share your experience!
+## ⚠️ Legal Notice
 
-For Mac users, I’m actively working on creating a dedicated PushTerm version with a native macOS-friendly GUI to make things easier and smoother. Stay tuned for updates!
+PushTerm v1 (this version) is **free and open-source** under the MIT License. You are welcome to use, modify, and distribute it freely.  
 
-Thanks for your patience and support as I build out better cross-platform compatibility.
+> I was going to make future versions patent-pending, but I decided not to. Only this original version (v1) is free for both commercial and non-commercial use.
 
+---
 
-## Support This Project 💖
+## 📚 Wiki Pages
 
-Hey there, amazing developers and supporters!  
+- [[Getting Started]] – Learn how to install and launch PushTerm.  
+- [[Configuration]] – Customize PushTerm to fit your workflow.  
+- [[Commands Reference]] – Full list of PushTerm commands with examples.  
+- [[Troubleshooting]] – Common issues and fixes.  
+- [[Contributing]] – How to contribute to PushTerm development.  
 
-This project—[PushTerm](https://github.com/Andrews3dfactory/PushTerm)—is built with passion, dedication, and a whole lot of coffee ☕. If you’ve found it useful, inspiring, or just plain awesome, consider supporting its development with a small donation.  
+---
 
-Every contribution helps keep the project alive, improving and evolving. Whether it’s a dollar or more, your generosity means the world!  
+## 📝 Platform Note
 
-## How You Can Help  
-- **Donate via [Patreon](https://www.patreon.com/c/Andrews3DFactory/membership) / [Venmo](https://venmo.com/Andrews3DFactory) / [PayPal](#)** (Insert your links here)  
-- **Sponsor on GitHub** (If applicable)  
+Currently, **PushTerm officially supports only Windows**.  
 
-Your support makes a real difference, and I truly appreciate every bit of it! 🚀  
+- If you get it working on Mac or Linux, that’s awesome! Please share your experience.  
+- A macOS-friendly GUI version is in the works for a smoother experience. Stay tuned!  
 
-Thank you for being part of this journey. Let’s keep building something great together!  
+---
 
+## 💖 Support This Project
+
+PushTerm is built with passion, dedication, and a lot of coffee ☕. If you’ve found it useful or inspiring, consider supporting its development:  
+
+- **Donate via [Patreon](https://www.patreon.com/c/Andrews3DFactory/membership), [Venmo](https://venmo.com/Andrews3DFactory), or [PayPal](#)**  
+- **Sponsor on GitHub** (if available)  
+
+Every contribution helps keep PushTerm alive, improving, and evolving. Your support truly makes a difference! 🚀  
+
+---
+
+## 📢 Update Coming Soon
+
+**Update (03/19/2026)**  
+PushTerm is being fully rebuilt from scratch.  
+
+⚡ **New Direction**  
+- Web-connected printer control (no SD card)  
+- Cleaner, easier UI  
+- More reliable automation  
+- Fully rewritten backend  
+*(Yes… partly because my SD card slot is broken 😅)*  
+
+💸 **Cost**  
+- 100% FREE — forever  
+- No paid features  
+- No locked tools  
+
+⏳ **Status**  
+In development — updates coming soon.  
