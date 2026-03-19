@@ -29,6 +29,7 @@ PushTerm v1 (this version) is **free and open-source** under the MIT License. Yo
 - [[Commands Reference]] – Full list of PushTerm commands with examples.  
 - [[Troubleshooting]] – Common issues and fixes.  
 - [[Contributing]] – How to contribute to PushTerm development.  
+- [[Update Coming Soon]] – See what’s coming in the next version of PushTerm.
 
 ---
 
