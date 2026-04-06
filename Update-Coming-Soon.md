@@ -1,7 +1,8 @@
-# 📢 Update Coming Soon
+## 📢 Update
 
-**Update (03/19/2026)**  
-PushTerm is being fully rebuilt from scratch.
+**(04/06/2026)**
+
+[PushTerm V2](https://github.com/Andrews3dfactory/PushTermV2) UI design is now **complete**!
 
 ---
 
@@ -13,6 +14,11 @@ PushTerm is being fully rebuilt from scratch.
 - Fully rewritten backend  
 *(Yes… partly because my SD card slot is broken 😅)*
 
+### ⚡ What’s New
+- Full **UI design finalized**: dark, futuristic, space-style theme  
+- Main layout set for terminal, queue, and controls  
+- Placeholder areas for drag-and-drop, buttons, and animations  
+- **Note:** UI is currently **design-only**; no interactive functionality yet 
 ---
 
 ## 💸 Cost
@@ -25,8 +31,12 @@ PushTerm is being fully rebuilt from scratch.
 
 ## ⏳ Status
 
-In development — updates coming soon.  
+UI ready for feedback — functionality still in development  
+- Terminal features, queue system, file upload/download, and Bambu Lab slicer integration coming next 
 
 ---
 
 Thanks for your patience! I’m excited to share the new version as soon as it’s ready. Stay tuned for progress, sneak peeks, and early access updates.
+
+### ❤️ Support
+Donations will be added soon if you want to support the project 🙌
